@@ -32,7 +32,7 @@ public class OrderMgmtService implements IOrderMgmtService {
 	public Order findById(Long id) {
 		System.out.println("OrderMgmtService.findById()");
 	    return orderRepo.findById(id)
-	           .orElseThrow(() -> new ErrorNotFound("Order not found with id: " + id));
+	           .orElseThrow(() -> new ErrorNotFound("Order not found with id: " + id+" !!!"));
 	}
 
 	@Override
